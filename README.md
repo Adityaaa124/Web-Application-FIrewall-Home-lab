@@ -203,8 +203,7 @@ DVWA is intentionally vulnerable and should only be deployed in an isolated lab 
 
 **Aditya Gaikwad**
 
-Cybersecurity Enthusiast | Aspiring Security Analyst
-
+Cybersecurity Enthusiast 
 [GitHub](https://github.com/Adityaaa124)
 
 ---
